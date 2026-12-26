@@ -1,7 +1,7 @@
 # Gutlog plugin
 
 The [Gutlog](https://getgutlog.com?ref=plugin) plugin for Claude Code, Codex, Cursor and other
-agents, by Meter: the hosted Gutlog MCP servers and nine skills.
+agents, by Meter: the hosted Gutlog MCP servers and ten skills.
 
 | skill | for |
 | --- | --- |

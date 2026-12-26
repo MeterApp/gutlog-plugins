@@ -20,6 +20,10 @@ analysis needs good days as much as bad ones. Log it with the symptom op your
 server lists (log_symptoms). If it is not listed yet, say so and keep the
 details for when it is.
 
+Pass on the progress line in its message: how many meals and check-ins the log
+still needs before a first comparison. It is a count, never a finding, so do
+not guess at a cause before it says there is enough.
+
 A good rhythm: a check-in 2–4 hours after a meal and one in the evening.
 `audit_diary` lists days with meals but no symptom log
 (`check: missing_symptoms`); offer to fill the last few.
