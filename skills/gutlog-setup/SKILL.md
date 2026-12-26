@@ -36,10 +36,14 @@ Hosted at `https://getgutlog.com/api/mcp` (streamable HTTP, OAuth sign-in). In
 Claude Code:
 
 ```bash
-claude mcp add --transport http gutlog https://getgutlog.com/api/mcp
+claude mcp add --transport http --scope user gutlog https://getgutlog.com/api/mcp
+claude mcp login gutlog
 ```
 
-then `/mcp` to sign in. On a machine without a browser, the person adds the
+The second command opens the person's browser to sign in (older versions: type
+`/mcp`, pick gutlog, Authenticate). If they also want Gutlog on their phone, add
+it on claude.ai instead (https://claude.ai/customize/connectors): Claude Code
+signed in to the same Claude account gets that connector too. On a machine without a browser, the person adds the
 server themselves with their own key, as shown in
 https://getgutlog.com/docs/mcp?ref=setup-plugin#claude-code. A client that only
 speaks stdio can use the CLI's bridge: `npx @meterapp/gutlog mcp`. Prices and

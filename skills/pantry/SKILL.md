@@ -18,7 +18,9 @@ whole shopping trip; each entry succeeds or fails on its own.
 1. Call `list_locations` to reuse the household's own names (Kitchen fridge ›
    Door, Garage freezer, Spice rack…).
 2. List what you can see, one item per food: a plain `name` ("whole milk",
-   "chicken thighs", "baby spinach"), `quantity` and `unit` when you can tell
+   "chicken thighs", "baby spinach"; not the full label: the brand goes in
+   `brand`, so "Acme Tomato Ketchup" is `name: "ketchup"`, `brand: "Acme"`;
+   a label name gets only a default expiry), `quantity` and `unit` when you can tell
    (1 gal, 2 lb, 6 each, 1 jar), and any printed date you can read with its
    kind (`use_by`, `best_by`, `sell_by`). Say `opened` when it clearly is.
 3. Call `add_pantry_items` with `location` set to where the photo was taken
@@ -26,7 +28,8 @@ whole shopping trip; each entry succeeds or fails on its own.
 4. Reply with a short summary: how many items, anything that expires within
    three days, any `warning` (e.g. eggs on a shelf instead of the fridge), and
    the `unresolved` names. For those, ask what they are or fix them later with
-   `update_pantry_items { ingredient_id }`.
+   `update_pantry_items { ingredient_id }` (or `foodkeeper_id` from
+   `get_shelf_life` with a plain name).
 
 A receipt is the same with `source: "receipt"`, `price` and `store`, and the
 location left out (Gutlog puts each item where FoodKeeper keeps it: milk in

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 (2026-12-23)
+
+- `gutlog-setup`: the Claude Code command adds Gutlog for every folder
+  (`--scope user`) and signs in with `claude mcp login gutlog`; someone who also
+  wants it on their phone adds it once on claude.ai instead.
+
 ## 0.3.0 (2026-11-19)
 
 - New skill `recipes`: work a recipe out from what is in the pantry and save

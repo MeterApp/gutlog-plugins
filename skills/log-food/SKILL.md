@@ -15,7 +15,7 @@ plan.
 
 One item per distinct food or drink:
 
-- `name`: plain words ("scrambled eggs", "flat white, whole milk").
+- `name`: plain English words ("scrambled eggs", "flat white, whole milk"), even when the person writes in another language: the food database is English. Keep their words in `title` or `note`.
 - `grams` (your estimate) or `portion: { quantity, unit }` ("1 cup", "2 slices").
 - `barcode` when you can read one; `label_text` for an ingredient list or
   nutrition panel you can read verbatim. Labels win over estimates.
