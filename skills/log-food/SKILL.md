@@ -26,6 +26,9 @@ One item per distinct food or drink:
     onion in a sauce, cheese under the top layer. **Include these**: they
     matter for calories and for the gut, and Gutlog asks about them.
   - Under 0.30: leave it out.
+- `nutrition`: your own calories and macros for the whole amount, for a food a
+  US database may not list (a regional brand, a home dish). Used only when
+  nothing matches; without it that item adds no calories.
 - `cooking_method` when it changes the numbers (fried, grilled).
 
 Add `meal_type` and `eaten_at` when it was not just now, `client` (chatgpt,
