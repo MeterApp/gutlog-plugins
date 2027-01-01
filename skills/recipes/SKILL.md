@@ -57,7 +57,7 @@ what worked and what to change. If they have not said how it went yet, record
 the cook without a rating and add it later with `cook_id`.
 
 - The result carries the recipe in the shape `log_meal` takes (its
-  "log_meal_recipe" field): pass that as `recipe` to put their serving in the
+  "log_meal_recipe" field): send that as `recipe` to put their serving in the
   diary, with `servings_eaten` set.
 - Take what was used out of the pantry with `consume_pantry_items`.
 - When the result has a `suggestion`, put it to them as a question.
@@ -85,10 +85,10 @@ or two, not the whole list. A weekly reminder email exists on Plus
   - An image with a public https address, including one you generated and
     hosted: `add_recipe_image { image: { url } }`. Set `generated: true` for
     anything an image model made.
-  - If you hold the bytes (a coding agent, the CLI, the API):
+  - If you hold the bytes (a coding agent):
     `add_recipe_image { image: { data, media_type } }`.
   - In a chat where the person attached a photo, or you made an image that
-    has no public address, you cannot pass the bytes to a tool. Call
+    has no public address, you cannot send the bytes to a tool. Call
     `create_recipe_upload_link` and give them the link: they open it, pick the
     photos, and it is done. Then `get_recipe` to confirm what arrived.
 

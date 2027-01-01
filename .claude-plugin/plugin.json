@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "gutlog",
   "displayName": "Gutlog",
-  "version": "0.3.1",
-  "description": "Gutlog by Meter: the food and gut database your AI assistant writes to. Log meals from a photo or a sentence with calories, macros, nutrients and ingredients (each with a confidence you can fix), scan barcodes, read your day, and check plans, from the conversation, the CLI or CI.",
+  "version": "0.3.2",
+  "description": "Gutlog by Meter: the food and gut database your AI assistant writes to. Log meals from a photo or a sentence with calories, macros, nutrients and ingredients (each with a confidence you can fix), scan barcodes, read your day, and check plans, from the conversation.",
   "author": {
     "name": "Gutlog by Meter",
     "email": "jonathan@getgutlog.com",
@@ -29,13 +29,6 @@
     "gutlog": {
       "type": "http",
       "url": "https://getgutlog.com/api/mcp",
-      "headers": {
-        "X-Gutlog-Integration": "plugin"
-      }
-    },
-    "gutlog-catalog": {
-      "type": "http",
-      "url": "https://getgutlog.com/api/mcp/catalog",
       "headers": {
         "X-Gutlog-Integration": "plugin"
       }

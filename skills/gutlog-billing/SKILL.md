@@ -1,16 +1,16 @@
 ---
 name: gutlog-billing
-description: Answer what Gutlog costs and what the person uses — plans and prices with no sign-in, today's photo analyses against the daily allowance, history, what Plus adds, and a Stripe Checkout link for a human to upgrade. Use for "how much is Gutlog", "why was my photo analysis refused", "what does Plus include", "upgrade me to Plus", "cancel my plan"; do not use for logging food (gutlog).
+description: Answer what Gutlog costs and what the person uses — plans and prices, today's photo analyses against the daily allowance, history, what Plus adds, and a Stripe Checkout link for a human to upgrade. Use for "how much is Gutlog", "why was my photo analysis refused", "what does Plus include", "upgrade me to Plus", "cancel my plan"; do not use for logging food (gutlog).
 ---
 
 # Gutlog plans, usage and upgrades
 
 Logging a meal you analyzed yourself (`log_meal` from a chat assistant), barcode
 scans and every edit are free and unlimited on every plan. What is metered is
-**analyses**: a photo or text analysis on Gutlog's own model (web app, CLI,
-API, email photos), counted per UTC day.
+**analyses**: a photo or text analysis on Gutlog's own model (for
+example a photo added in the web app), counted per UTC day.
 
-1. **Prices** (no credential): `get_pricing` returns Free and Plus with monthly
+1. **Prices:** `get_pricing` returns Free and Plus with monthly
    and yearly prices, analyses per day, history days, features and a
    checkout link.
 2. **Usage:** `get_account` returns the plan, today's analyses used and left

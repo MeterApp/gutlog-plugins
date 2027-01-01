@@ -49,7 +49,9 @@ Edits always win over estimates and every edit is recorded. Use the meal edit
 ops your server lists (update_meal for a portion or a swapped food,
 confirm_ingredients and reject_ingredients for the answers to the questions,
 add_ingredients, set_nutrients to lock a value they know, delete_meal,
-copy_meal for "same as yesterday's breakfast"). If a needed edit op is not
+copy_meal for "same as yesterday's breakfast"). When an item matched the wrong
+food, fix that item with update_meal; deleting the meal and logging it again
+loses the person's answers and what Gutlog learns from the fix. If a needed edit op is not
 listed yet, tell the person what you would change and log a corrected meal
 only if they ask.
 

@@ -40,7 +40,7 @@ the fridge, rice in the pantry, bananas on the counter). Barcodes go in `gtin`.
 - Eaten or cooked with: `consume_pantry_items` by `item_id`, or by
   `ingredient_id` or `name` (the soonest-expiring is used first), with a
   `quantity` in any unit of the same kind (200 g from a 1 lb pack). When it
-  went into a meal you logged with `log_meal`, pass its `meal_id`.
+  went into a meal you logged with `log_meal`, include its `meal_id`.
 - Opened, cooked, recounted, a date read later: `update_pantry_items`.
 - Into the freezer or out of it: `move_pantry_items` (it becomes frozen or
   thawed and its date moves).

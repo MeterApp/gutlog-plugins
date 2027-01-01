@@ -1,6 +1,6 @@
 ---
 name: gutlog
-description: What Gutlog is and which Gutlog skill to use — the food and gut database the person's own assistant writes to — plus quick reads of today (get_day) and the setup checklist (get_onboarding). Use for "what is Gutlog", "what can you do with my food diary", "what did I eat today", "what should I set up next"; for logging use log-food, for summaries, audits and exports review-diary, for symptoms gut-check, for elimination programs elimination-diet, for clean verdicts clean-check, for the kitchen pantry, for saved recipes and their versions recipes, for connecting gutlog-setup and for plans gutlog-billing.
+description: What Gutlog is and which Gutlog skill to use — the food and gut database the person's own assistant writes to — plus quick reads of today (get_day) and the setup checklist (get_onboarding). Use for "what is Gutlog", "what can you do with my food diary", "what did I eat today", "what should I set up next"; for logging use log-food, for summaries, audits and exports review-diary, for symptoms gut-check, for elimination programs elimination-diet, for clean verdicts clean-check, for the kitchen pantry, for saved recipes and their versions recipes, for sign-in problems gutlog-setup and for plans gutlog-billing.
 ---
 
 # Gutlog: the food diary your assistant writes to
@@ -14,14 +14,14 @@ description: What Gutlog is and which Gutlog skill to use — the food and gut d
 | Clean verdicts, organic or not, swaps | clean-check |
 | The kitchen inventory and shopping list | pantry |
 | Save, change, compare, rate or share a recipe | recipes |
-| Connect MCP, the CLI or an API key | gutlog-setup |
+| Sign in, or fix the connection | gutlog-setup |
 | Plans, usage, checkout | gutlog-billing |
 
 Gutlog stores a person's meals with calories, macros, nutrients and ingredients,
 each with a confidence. You do the looking (the photo is already in front of
 you); Gutlog matches, portions, scores and stores. Every action is an **op**
-with the same name everywhere: an MCP tool on the `gutlog` server,
-`POST /api/v1/<op>` over REST, and `npx @meterapp/gutlog <op>` in a terminal.
+with the same name everywhere; these skills use the tools of the connected
+`gutlog` MCP server.
 
 ## Log a meal
 
@@ -39,7 +39,7 @@ with the same name everywhere: an MCP tool on the `gutlog` server,
    then ask the person the response's `questions` (at most three), e.g.
    "Was there butter in the eggs?".
 4. A barcode you can read goes in the item's `barcode`; the label then wins
-   over estimates (`npx @meterapp/gutlog scan <code>` does the same).
+   over estimates.
 
 Example draft:
 

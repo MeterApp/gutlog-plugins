@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.2 (2027-01-01)
+
+- The plugin uses one connection, the signed-in Gutlog server. The separate
+  prices-only server is gone from it; `get_pricing` works once you are signed in.
+- Skills use the connected tools only. They no longer tell an agent to run a
+  package, add a server by command or create an API key; `gutlog-setup` covers
+  sign-in, and scripts and CI are in the docs.
+- `log-food`: a wrong match is fixed on the logged meal, not by deleting it and
+  logging it again.
+- The README says what the plugin sends and where.
+
 ## 0.3.1 (2026-12-23)
 
 - `gutlog-setup`: the Claude Code command adds Gutlog for every folder

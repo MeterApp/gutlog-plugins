@@ -1,6 +1,13 @@
 interface:
   display_name: "Gutlog setup"
-  short_description: "Connect the CLI, MCP or an API key"
-  default_prompt: "Use $gutlog-setup to connect this machine to Gutlog and add its MCP server."
+  short_description: "Sign in and check the connection"
+  default_prompt: "Use $gutlog-setup to check that I am signed in to Gutlog."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "gutlog"
+      description: "Gutlog hosted MCP server"
+      transport: "streamable_http"
+      url: "https://getgutlog.com/api/mcp"
 policy:
   allow_implicit_invocation: true
